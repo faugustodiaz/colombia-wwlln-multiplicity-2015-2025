@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated research article."
+type: software
+title: "WWLLN-Observed Lightning Multiplicity in Colombia (2015–2025)"
+authors:
+  - family-names: "Diaz-Ortiz"
+    given-names: "Fernando"
+  - family-names: "Roa-Laguado"
+    given-names: "Ismael"
+  - family-names: "Patiño-Carrillo"
+    given-names: "Alejandro"
+version: 1.0.0
+date-released: 2026-12-20
+keywords:
+  - lightning multiplicity
+  - WWLLN
+  - flash reconstruction
+  - DBSCAN
+  - Colombia
